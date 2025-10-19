@@ -27,23 +27,24 @@ export default class NewUser{
   }
     
 
-  async newUserCreation(empName, userName, password, confirmPwd ){
+  async newUserCreation(userName, password, confirmPwd ){
 
     await this.adminOption.click();
     await this.addButton.click();
     await this.userRoleDropdown.click();
+    //await this.page.waitForTimeout(2000);
     await this.userRoleValue.click();
-    //await this.empNameInput.fill(empName);
     const empInput = await this.page.locator('//input[@placeholder="Type for hints..."]');
 await empInput.fill('orange test');
 
 
 // Wait for any dropdown option to appear
-await this.page.waitForSelector("//div[@role='option']", { state: 'visible', timeout: 7000 });
-
+await this.page.waitForSelector("//div[@role='option']", { state: 'visible', timeout: 5000 });
+await this.page.waitForTimeout(7000);
 // Use keyboard to select the first suggestion
 await empInput.press('ArrowDown');
 await empInput.press('Enter');
+
 
 
     //await this.employeeSelection.click();
@@ -53,6 +54,7 @@ await empInput.press('Enter');
     await this.passwordInput.fill(password);
     await this.confirmPwd.fill(confirmPwd);
     await this.loginButton.click();
+    //await this.page.waitForTimeout(3000);
   }
   
 
