@@ -1,0 +1,8 @@
+
+🔍 Web Server Log Summary
+----------------------------------------
+Total 404 Errors: 0
+
+📄 Top 5 Requested Pages:
+
+🌐 Top 5 IPs by Request Count:

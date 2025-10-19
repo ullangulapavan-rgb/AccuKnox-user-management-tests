@@ -1,0 +1,6 @@
+2025-10-18 16:56:01,291 - INFO - \U0001f680 Backup process started
+2025-10-18 16:56:01,292 - ERROR - \u274c Compression failed: [Errno 2] No such file or directory: '/tmp/backup_20251018_165601.tar.gz'
+2025-10-18 16:56:01,292 - ERROR - \u274c Backup failed during compression
+2025-10-18 16:56:05,490 - INFO - \U0001f680 Backup process started
+2025-10-18 16:56:05,490 - ERROR - \u274c Compression failed: [Errno 2] No such file or directory: '/tmp/backup_20251018_165605.tar.gz'
+2025-10-18 16:56:05,491 - ERROR - \u274c Backup failed during compression
